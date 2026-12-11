@@ -3,7 +3,6 @@ import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import telebot
 
-BOT_TOKEN = os.getenv("9256229061:AAF3LVIWCn-owcMsy65HPPariuuLpDNriKQ")
 if not 9256229061:AAF3LVIWCn-owcMsy65HPPariuuLpDNriKQ:
     raise ValueError("BOT_TOKEN topilmadi! Hosting sozlamalariga 9256229061:AAF3LVIWCn-owcMsy65HPPariuuLpDNriKQ kiriting.")
 
